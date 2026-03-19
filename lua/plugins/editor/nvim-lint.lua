@@ -4,6 +4,10 @@ return {
   event = { 'BufReadPre', 'BufNewFile' },
   config = function()
     local lint = require 'lint'
+    lint.linters.markdownlint.args = {
+      '--disable', 'MD013', '--',
+    }
+
     lint.linters_by_ft = {
       markdown = { 'markdownlint' },
       python = { 'ruff' },
