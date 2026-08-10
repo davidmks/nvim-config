@@ -142,16 +142,14 @@ return {
     })
     require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
-    require('mason-lspconfig').setup {
-      ensure_installed = {},
-      automatic_installation = false,
-      handlers = {
-        function(server_name)
-          local server = servers[server_name] or {}
-          server.capabilities = vim.tbl_deep_extend('force', {}, capabilities, server.capabilities or {})
-          require('lspconfig')[server_name].setup(server)
-        end,
-      },
-    }
+    -- Register the configs above. mason-lspconfig v2 dropped `handlers`, so
+    -- settings are applied through vim.lsp.config and it enables the installed
+    -- servers itself via `automatic_enable`, which is on by default.
+    vim.lsp.config('*', { capabilities = capabilities })
+    for server, config in pairs(servers) do
+      vim.lsp.config(server, config)
+    end
+
+    require('mason-lspconfig').setup { ensure_installed = {} }
   end,
 }
