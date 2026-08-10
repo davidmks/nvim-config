@@ -56,3 +56,10 @@ vim.opt.scrolloff = 10
 
 -- Prompt to save instead of error
 vim.opt.confirm = true
+
+-- Spell checking, turned on per filetype in autocmds.lua
+vim.opt.spelllang = 'en_us'
+-- Split camelCase before checking, so `myVarName` reads as three words
+vim.opt.spelloptions = 'camel'
+-- Words added with `zg` land here
+vim.opt.spellfile = vim.fn.stdpath 'config' .. '/spell/en.utf-8.add'

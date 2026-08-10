@@ -17,6 +17,11 @@ end, { desc = 'Copy file path (relative)' })
 -- Exit terminal mode
 vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Exit terminal mode' })
 
+-- Toggle spell checking. `]s` jumps to the next mistake, `1z=` fixes it, `zg` accepts it.
+vim.keymap.set('n', '<leader>S', function()
+  vim.opt_local.spell = not vim.opt_local.spell:get()
+end, { desc = 'Toggle [S]pell check' })
+
 -- System clipboard
 vim.keymap.set({ 'n', 'v' }, '<leader>y', '"+y', { desc = 'Yank to system clipboard' })
 vim.keymap.set({ 'n', 'v' }, '<leader>p', '"+p', { desc = 'Paste from system clipboard' })
