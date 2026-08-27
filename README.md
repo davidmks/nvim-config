@@ -15,6 +15,7 @@ a multi-file structure and extended with additional plugins.
 │   │   └── autocmds.lua  # Autocommands
 │   ├── plugins/
 │   │   ├── editor/       # Editor enhancements
+│   │   ├── formatting/   # Formatting & linting
 │   │   ├── git/          # Git integration
 │   │   ├── lsp/          # Language server & completion
 │   │   ├── testing/      # Test runners
@@ -30,16 +31,20 @@ Each plugin has its own file for easy customization and maintenance.
 
 - **telescope.nvim** - Fuzzy finder
 - **oil.nvim** - File explorer
+- **nvim-tree.lua** - File explorer sidebar
 - **harpoon** - Quick file navigation
 - **which-key.nvim** - Keybinding hints
 - **mini.nvim** - Collection of small utilities
-- **conform.nvim** - Formatting
-- **nvim-lint** - Linting
 - **overseer.nvim** - Task runner
 - **todo-comments.nvim** - Highlight TODO comments
 - **nvim-autopairs** - Auto-close brackets
 - **guess-indent.nvim** - Auto-detect indentation
 - **indent-blankline.nvim** - Indent guides
+
+### Formatting
+
+- **conform.nvim** - Formatting
+- **nvim-lint** - Linting
 
 ### Git
 
