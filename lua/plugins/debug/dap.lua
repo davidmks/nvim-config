@@ -42,7 +42,9 @@ return {
       port = '${port}',
       executable = {
         command = 'node',
-        args = { js_debug_path, '${port}' },
+        -- Without an explicit host, dapDebugServer.js binds to the IPv6
+        -- loopback (::1) only, which the IPv4 client below can't reach.
+        args = { js_debug_path, '${port}', '127.0.0.1' },
       },
     }
     for _, language in ipairs { 'javascript', 'typescript', 'javascriptreact', 'typescriptreact' } do
