@@ -4,6 +4,9 @@ A modular Neovim configuration based on
 [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim), reorganized into
 a multi-file structure and extended with additional plugins.
 
+Leader key is `<Space>` - press it and wait for which-key.nvim to list
+available bindings.
+
 ## Structure
 
 ```text
@@ -14,6 +17,7 @@ a multi-file structure and extended with additional plugins.
 │   │   ├── keymaps.lua   # Global keybindings
 │   │   └── autocmds.lua  # Autocommands
 │   ├── plugins/
+│   │   ├── debug/        # Debug Adapter Protocol setup
 │   │   ├── editor/       # Editor enhancements
 │   │   ├── formatting/   # Formatting & linting
 │   │   ├── git/          # Git integration
@@ -40,6 +44,7 @@ Each plugin has its own file for easy customization and maintenance.
 - **nvim-autopairs** - Auto-close brackets
 - **guess-indent.nvim** - Auto-detect indentation
 - **indent-blankline.nvim** - Indent guides
+- **markdown-preview.nvim** - Live-preview Markdown in the browser
 
 ### Formatting
 
@@ -57,6 +62,9 @@ Each plugin has its own file for easy customization and maintenance.
 - **nvim-lspconfig** - LSP configuration
 - **blink.cmp** - Completion
 - **lazydev.nvim** - Neovim Lua development
+- **tailwind-tools.nvim** - Tailwind CSS class previews and sorting
+- **mason.nvim** - Auto-installs LSP servers, formatters, and linters on
+  first launch
 
 ### Debugging
 
@@ -65,7 +73,7 @@ Each plugin has its own file for easy customization and maintenance.
 - **nvim-dap-virtual-text** - Inline variable values while stepping
 - **nvim-dap-go** - Go debugging via Delve
 - **nvim-dap-python** - Python debugging via debugpy
-- JavaScript/TypeScript debugging via vscode-js-debug (`js-debug-adapter`, wired up manually in `dap.lua`)
+- **vscode-js-debug** - JavaScript/TypeScript debugging (`js-debug-adapter`, wired up manually in `dap.lua`)
 
 ### Testing
 
@@ -128,3 +136,7 @@ Lazy.nvim will automatically install all plugins on first launch.
 
 Based on [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)
 by the Neovim community.
+
+## License
+
+[MIT](LICENSE.md)
