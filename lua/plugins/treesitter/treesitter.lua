@@ -7,8 +7,13 @@ return {
     vim.o.foldlevel = 99
     vim.o.foldlevelstart = 99
 
-    local parsers = { 'bash', 'c', 'css', 'diff', 'go', 'html', 'javascript', 'lua', 'luadoc', 'markdown', 'markdown_inline', 'python', 'query', 'typescript', 'vim', 'vimdoc', 'yaml' }
-    local filetypes = { 'bash', 'sh', 'c', 'css', 'diff', 'go', 'html', 'javascript', 'lua', 'markdown', 'python', 'query', 'typescript', 'vim', 'help', 'yaml' }
+    -- 'jsonc' has no separate parser: it maps to the 'json' parser automatically.
+    local parsers =
+      { 'bash', 'c', 'css', 'diff', 'go', 'html', 'javascript', 'json', 'lua', 'luadoc', 'markdown', 'markdown_inline', 'python', 'query', 'tsx', 'typescript', 'vim', 'vimdoc', 'yaml' }
+    local filetypes = {
+      'bash', 'sh', 'c', 'css', 'diff', 'go', 'html', 'javascript', 'javascriptreact', 'json', 'jsonc',
+      'lua', 'markdown', 'python', 'query', 'typescript', 'typescriptreact', 'vim', 'help', 'yaml',
+    }
 
     require('nvim-treesitter').install(parsers)
 
