@@ -39,6 +39,7 @@ Each plugin has its own file for easy customization and maintenance.
 - **todo-comments.nvim** - Highlight TODO comments
 - **nvim-autopairs** - Auto-close brackets
 - **guess-indent.nvim** - Auto-detect indentation
+- **indent-blankline.nvim** - Indent guides
 
 ### Git
 
