@@ -53,9 +53,18 @@ Each plugin has its own file for easy customization and maintenance.
 - **blink.cmp** - Completion
 - **lazydev.nvim** - Neovim Lua development
 
+### Debugging
+
+- **nvim-dap** - Debug Adapter Protocol client
+- **nvim-dap-ui** - Debugger UI (breakpoints, variables, stacks)
+- **nvim-dap-virtual-text** - Inline variable values while stepping
+- **nvim-dap-go** - Go debugging via Delve
+- **nvim-dap-python** - Python debugging via debugpy
+- JavaScript/TypeScript debugging via vscode-js-debug (`js-debug-adapter`, wired up manually in `dap.lua`)
+
 ### Testing
 
-- **neotest** - Test runner (pytest, Go, Vitest, Jest)
+- **neotest** - Test runner (pytest, Go, Vitest, Jest), with `<leader>td` to debug the nearest test via DAP
 
 ### Treesitter
 

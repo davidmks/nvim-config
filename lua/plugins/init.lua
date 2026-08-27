@@ -1,5 +1,6 @@
 -- Plugin imports by category
 return {
+  { import = 'plugins.debug' },
   { import = 'plugins.editor' },
   { import = 'plugins.git' },
   { import = 'plugins.lsp' },

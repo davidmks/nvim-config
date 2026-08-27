@@ -20,6 +20,7 @@ return {
   },
   keys = {
     { '<leader>tn', function() require('neotest').run.run() end, desc = '[T]est [N]earest' },
+    { '<leader>td', function() require('neotest').run.run { strategy = 'dap' } end, desc = '[T]est [D]ebug nearest' },
     { '<leader>tf', function() require('neotest').run.run(vim.fn.expand '%') end, desc = '[T]est [F]ile' },
     { '<leader>ts', function() require('neotest').summary.toggle() end, desc = '[T]est [S]ummary' },
     { '<leader>to', function() require('neotest').output.open { enter = true } end, desc = '[T]est [O]utput' },
