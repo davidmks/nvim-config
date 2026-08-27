@@ -22,6 +22,10 @@ vim.opt.showmode = false
 
 -- Indentation
 vim.opt.breakindent = true
+-- Fallback for files guess-indent.nvim has nothing to infer from (e.g. new files)
+vim.opt.expandtab = true
+vim.opt.shiftwidth = 2
+vim.opt.tabstop = 2
 
 -- Persistent undo
 vim.opt.undofile = true
