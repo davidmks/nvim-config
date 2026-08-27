@@ -43,6 +43,7 @@ return {
       { '<leader>d', group = '[D]ebug' },
       { '<leader>o', group = '[O]verseer' },
       { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } },
+      { '<leader>u', group = '[U]I toggle' },
     },
   },
 }
