@@ -142,6 +142,11 @@ return {
       'delve',
       'debugpy',
       'js-debug-adapter',
+      'markdownlint',
+      'shellcheck',
+      'yamllint',
+      'hadolint',
+      'golangci-lint',
     })
     require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
