@@ -15,7 +15,8 @@ available bindings.
 │   ├── core/
 │   │   ├── options.lua   # Editor options (vim.opt settings)
 │   │   ├── keymaps.lua   # Global keybindings
-│   │   └── autocmds.lua  # Autocommands
+│   │   ├── autocmds.lua  # Autocommands
+│   │   └── theme.lua     # Follows the `theme` script, adds :Theme
 │   ├── plugins/
 │   │   ├── debug/        # Debug Adapter Protocol setup
 │   │   ├── editor/       # Editor enhancements
@@ -89,6 +90,10 @@ Each plugin has its own file for easy customization and maintenance.
 
 - rose-pine
 - tokyonight
+- gruvbox
+- nord
+
+The `theme` script in [dotfiles](https://github.com/davidmks/dotfiles) picks the theme for Ghostty, tmux and Neovim together. Every open Neovim switches when it runs. `:Theme` opens a picker that runs the same script. Without the script, Neovim falls back to rose-pine.
 
 ## Installation
 
@@ -130,7 +135,8 @@ Lazy.nvim will automatically install all plugins on first launch.
   `lua/plugins/` subdirectory
 - **Change keymaps**: Edit `lua/core/keymaps.lua`
 - **Change options**: Edit `lua/core/options.lua`
-- **Switch theme**: Edit files in `lua/themes/`
+- **Switch theme**: Run `:Theme`, or `theme <name>` in the shell
+- **Change theme options**: Edit files in `lua/themes/`
 
 ## Credits
 

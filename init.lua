@@ -37,3 +37,5 @@ require('lazy').setup({
     },
   },
 })
+
+require('core.theme').setup()

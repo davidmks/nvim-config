@@ -1,12 +1,9 @@
 -- Tokyo Night colorscheme
 return {
   'folke/tokyonight.nvim',
-  enabled = vim.g.colorscheme == 'tokyonight',
+  lazy = true,
   priority = 1000,
-  config = function()
-    require('tokyonight').setup {
-      styles = { comments = { italic = false } },
-    }
-    vim.cmd.colorscheme 'tokyonight'
-  end,
+  opts = {
+    styles = { comments = { italic = false } },
+  },
 }
