@@ -45,7 +45,7 @@ Each plugin has its own file for easy customization and maintenance.
 - **nvim-autopairs** - Auto-close brackets
 - **guess-indent.nvim** - Auto-detect indentation
 - **indent-blankline.nvim** - Indent guides
-- **markdown-preview.nvim** - Live-preview Markdown in the browser
+- **live-preview.nvim** - Live-preview Markdown in the browser
 
 ### Formatting
 

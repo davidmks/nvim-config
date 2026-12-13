@@ -44,6 +44,7 @@ return {
       { '<leader>o', group = '[O]verseer' },
       { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } },
       { '<leader>u', group = '[U]I toggle' },
+      { '<leader>M', group = '[M]arkdown' },
     },
   },
 }
