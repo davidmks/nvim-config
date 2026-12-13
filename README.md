@@ -37,7 +37,6 @@ Each plugin has its own file for easy customization and maintenance.
 - **telescope.nvim** - Fuzzy finder
 - **oil.nvim** - File explorer
 - **nvim-tree.lua** - File explorer sidebar
-- **harpoon** - Quick file navigation
 - **which-key.nvim** - Keybinding hints
 - **mini.nvim** - Collection of small utilities
 - **overseer.nvim** - Task runner
