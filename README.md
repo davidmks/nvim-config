@@ -62,7 +62,6 @@ Each plugin has its own file for easy customization and maintenance.
 - **nvim-lspconfig** - LSP configuration
 - **blink.cmp** - Completion
 - **lazydev.nvim** - Neovim Lua development
-- **tailwind-tools.nvim** - Tailwind CSS class previews and sorting
 - **mason.nvim** - Auto-installs LSP servers, formatters, and linters on
   first launch
 
